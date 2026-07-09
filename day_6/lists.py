@@ -62,3 +62,22 @@ print(b)
 
 c = a + b + l + list
 print(c)
+
+string = 'Learning Python is fun'
+listt = string.split()
+print(listt)
+
+listt1 = ['I', 'am', 'learning', 'Python']
+listt2 = '-'.join(listt1)
+print(listt2)
+
+listt1.pop()
+print(listt1)
+
+v = ['a', 'b', 'c', 'd', 'e']
+v.pop(2)
+print(v)
+
+g = ['a', 'b', 'c', 'd', 'e',[1,2,3,4,5]]
+g[5].append(6)
+print(g)
