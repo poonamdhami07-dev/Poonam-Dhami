@@ -1,0 +1,33 @@
+a = input("Enter the number: ")
+print(f"Multiplicaton tabble of  {a} is :")
+try :
+    for i in range(1,11):
+        print(f"{int(a)} X {i}={int(a)*i}")
+except: 
+    #if we write invalid input it will run below except 
+    print("Some error ocurred.")
+
+finally:#finally keywords run every time even after error and function return.
+    print("End of program.")
+
+
+
+def func1():
+    try:
+        l = [1,3,2,4]
+        l = int(input("Enter the index: "))
+        print(l[i])
+        return 1
+    except:
+        print('error suspected.')
+
+    finally:
+        ('function last task.')
+
+
+a = int(input("Enter value between 5 and 9: "))
+
+if(a<5 or a>9):
+    raise ValueError ("Value should be between 5 and 9.")
+# custom error raise by raise keyword and create error. 
+
